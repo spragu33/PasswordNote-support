@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>PasswordNote 支持中心 · Support</title>
+  <meta name="description" content="创建和恢复 PasswordNote 保险库，设置自动填充、身份验证器和 Apple Watch，了解 Mac 与 Chrome 扩展。">
+  <link rel="icon" href="./icon.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="support">
+  <main>
+    <section id="zh" aria-labelledby="zh-title">
+      <header>
+        <nav aria-label="支持中心导航">
+          <a class="brand" href="./">PasswordNote</a>
+          <a href="#guide">使用指南</a><a href="./privacy.html">隐私政策</a><a href="#en" lang="en">English</a>
+        </nav>
+      </header>
+      <div class="hero">
+        <img src="./icon.png" width="104" height="104" alt="">
+        <h1 id="zh-title">PasswordNote 支持中心</h1>
+        <p>从第一次保存密码，到换机找回保险库。</p>
+        <div class="actions"><a class="button" href="#guide">开始使用</a><a href="#downloads">Mac 与 Chrome 扩展 ↘</a></div>
+      </div>
+      <div class="wrap">
+        <section id="guide">
+          <h2>使用指南</h2>
+          <p>适用于 iOS 18 和 iPadOS 18 或更高版本。当前 App 使用简体中文。</p>
+          <div class="topics">
+            <article>
+              <h3>创建保险库</h3>
+              <p>首次打开时点「创建保险库」，设置至少 12 个字符的主密码，选择是否启用 iCloud。请在安全的地方另存主密码。已有备份时，选择「从 iCloud 恢复」。</p>
+              <p>在「类别」点 ＋，选择项目类型并保存。可在项目详情添加标签或收藏。</p>
+            </article>
+            <article>
+              <h3>在登录框中填入密码</h3>
+              <p>在「设置 → 密码自动填充」打开系统设置并启用 PasswordNote。在支持的登录框中选取账号，验证身份后填入。</p>
+              <p>没有匹配项时，点「新建密码」。核对网站后选「保存并填入」，再自行提交。此操作不会修改网站密码。</p>
+            </article>
+            <article>
+              <h3>添加身份验证器</h3>
+              <p>打开「类别 → 身份验证器 → ＋」，扫描网站的单个设置二维码，或手动输入设置密钥。可将验证码关联到已有登录信息。</p>
+              <p>回到网站输入生成的验证码，确认绑定后另存恢复码。支持标准 TOTP，不支持推送审批。</p>
+            </article>
+            <article>
+              <h3>在手表上离线查看</h3>
+              <p>先为配对的 Apple Watch 设置手表密码。在 iPhone 的项目详情点「添加到 Apple Watch」。手表首次打开并同步后，即可只读查看选中的密码。</p>
+              <p>在 iPhone 上修改或移除项目。手表离线时仍保留上次成功同步的副本。</p>
+            </article>
+          </div>
+        </section>
+        <section id="faq">
+          <h2>常见问题</h2>
+          <details>
+            <summary>换机或重新安装后，怎样恢复？</summary>
+            <p>先在原设备「设置 → iCloud 同步与备份」确认最近一次备份成功。新设备登录相同 Apple 账户，在欢迎页点「从 iCloud 恢复」，选主备份和日期，输入备份时的主密码。验证后核对数量，再确认恢复。</p>
+            <p>恢复会替换本机内容，无法自动合并。恢复最新主备份会开启同步。若两台设备都改过数据，请先核对差异，避免覆盖。</p>
+          </details>
+          <details>
+            <summary>忘记主密码，能通过 Apple 账户找回吗？</summary>
+            <p>不能。Apple 账户和开发者都无法重置主密码。若原设备仍能通过面容 ID 或触控 ID 解锁，请先妥善保留可访问的记录，避免卸载应用或重置设备。</p>
+          </details>
+          <details>
+            <summary>为什么创建通行密钥时需要 iCloud？</summary>
+            <p>即使关闭自动备份，确认创建也会将整个加密保险库备份到当前 iCloud 账户，并回读验证。请先检查网络和 iCloud 空间。若显示仅保存到本机，请重试备份，并在网站核对注册结果。</p>
+          </details>
+          <details>
+            <summary>为什么网页没有密码候选？</summary>
+            <p>检查系统自动填充设置和 App 的「显示匹配账号建议」，再解锁一次。核对完整主机名和端口。部分自定义输入框不支持系统自动填充。在 Chrome 中还需单独安装并授权扩展。</p>
+          </details>
+        </section>
+        <section id="downloads" class="download">
+          <h2>Mac 与 Chrome 扩展</h2>
+          <p><strong>Mac 版暂未提供公共安装包。</strong>Chrome 扩展 0.5.8 需要配套的 PasswordNote Mac 开发版及本机连接组件。仅安装扩展无法使用保险库。</p>
+          <div class="actions"><a class="button" href="./downloads/PasswordNote-Chrome-0.5.8.zip" download>下载 Chrome 扩展 0.5.8</a><a href="./downloads/SHA256SUMS.txt">SHA-256 校验值</a></div>
+          <h3>已安装配套 Mac 版？</h3>
+          <ol>
+            <li>下载并解压 ZIP，保留扩展文件夹。打开 <code>chrome://extensions</code>，开启「开发者模式」，点「加载已解压的扩展程序」，选择包含 <code>manifest.json</code> 的目录。</li>
+            <li>在普通 HTTPS 登录页打开 PasswordNote，启用「登录框密码候选」并授予网站权限。刷新页面，点用户名或密码框。</li>
+            <li>在 Mac 窗口核对网站和端口后确认填充。网页可以读取已填入的内容。你可以随时撤销网站权限，改用工具栏手动填充。</li>
+          </ol>
+          <p>扩展不支持无痕窗口和部分嵌入式或分步表单。扩展只能在 Mac 上检查通行密钥，不能在 Chrome 内用它注册或登录。</p>
+        </section>
+        <section class="contact" id="contact">
+          <h2>仍然需要帮助？</h2>
+          <p>反馈时只需描述设备型号、系统版本、应用版本和复现步骤。请勿公开个人信息、账号、密码、验证码、二维码、截图或保险库文件。</p>
+          <a href="https://github.com/spragu33">前往开发者 GitHub 主页 ↗</a>
+        </section>
+      </div>
+      <footer><a href="./privacy.html">隐私政策</a> · <a href="#zh">返回顶部 ↑</a></footer>
+    </section>
+    <section id="en" lang="en" aria-labelledby="en-title">
+      <header>
+        <nav aria-label="Support navigation">
+          <a class="brand" href="#en">PasswordNote</a>
+          <a href="#en-guide">Guide</a><a href="./privacy.html#en">Privacy</a><a href="#zh" lang="zh-Hans">简体中文</a>
+        </nav>
+      </header>
+      <div class="hero">
+        <img src="./icon.png" width="104" height="104" alt="">
+        <h1 id="en-title">PasswordNote Support</h1>
+        <p>Save your first login, set up AutoFill, or restore your vault on a new device.</p>
+        <div class="actions"><a class="button" href="#en-guide">Get started</a><a href="#en-downloads">Mac and Chrome ↘</a></div>
+      </div>
+      <div class="wrap">
+        <section id="en-guide">
+          <h2>User guide</h2>
+          <p>For iOS 18 and iPadOS 18 or later. The app interface is currently in Simplified Chinese.</p>
+          <div class="topics">
+            <article>
+              <h3>Create a vault</h3>
+              <p>Tap 创建保险库, set a master password of at least 12 characters, and decide whether to use iCloud. Keep your master password somewhere safe. If you already have a backup, choose 从 iCloud 恢复 instead.</p>
+              <p>Tap ＋ in 类别 to add an item. Add tags or mark it as a favorite in item details.</p>
+            </article>
+            <article>
+              <h3>Fill a login</h3>
+              <p>Open 设置 → 密码自动填充 and follow the link to system settings. Enable PasswordNote. Select an account in a supported login field and verify your identity.</p>
+              <p>If there’s no match, tap 新建密码. Check the address, then tap 保存并填入 to save and fill. Submit the form yourself. This does not change your password on the website.</p>
+            </article>
+            <article>
+              <h3>Add an authenticator</h3>
+              <p>Open 类别 → 身份验证器 → ＋. Scan a single setup QR code or enter its secret manually. You can link the generator to an existing login.</p>
+              <p>Enter the generated code on the website, confirm setup, and keep your recovery codes separately. PasswordNote supports TOTP codes. Push approvals are unavailable.</p>
+            </article>
+            <article>
+              <h3>View passwords on your watch</h3>
+              <p>Set a passcode on your paired Apple Watch. In item details on iPhone, tap 添加到 Apple Watch. Open the watch app and let it sync once. You can now view selected passwords offline.</p>
+              <p>Make changes and removals on iPhone. An offline watch keeps the last copy until its next successful sync.</p>
+            </article>
+          </div>
+        </section>
+        <section id="en-faq">
+          <h2>Common questions</h2>
+          <details>
+            <summary>How do I restore my vault after reinstalling or changing devices?</summary>
+            <p>Check the latest successful backup under 设置 → iCloud 同步与备份 on the original device. Use the same Apple Account on the new device and choose 从 iCloud 恢复. Select the primary backup and date, then enter the master password used for that backup. Verify the item count before confirming.</p>
+            <p>Restoring replaces local data without merging. Restoring the latest primary backup enables sync. If both devices have changes, compare them before replacing anything.</p>
+          </details>
+          <details>
+            <summary>Can my Apple Account reset my master password?</summary>
+            <p>No. Neither Apple nor the developer can reset it. If biometrics still unlock the vault, safeguard the records you can access before uninstalling the app or resetting your device.</p>
+          </details>
+          <details>
+            <summary>Why does creating a passkey require iCloud?</summary>
+            <p>Even with automatic backups off, confirming creation backs up the entire encrypted vault to your current iCloud account and verifies the backup. Check connectivity and iCloud storage. If the passkey was only saved locally, retry the backup and check registration on the website.</p>
+          </details>
+          <details>
+            <summary>Why are login suggestions missing?</summary>
+            <p>Check system AutoFill and 显示匹配账号建议, then unlock PasswordNote once. Check the exact hostname and port. Some custom fields do not support AutoFill. Chrome also requires a separate extension and site permission.</p>
+          </details>
+        </section>
+        <section id="en-downloads" class="download">
+          <h2>Mac and Chrome</h2>
+          <p><strong>A public Mac installer is not yet available.</strong> Chrome extension 0.5.8 requires the matching PasswordNote Mac development build and its local bridge. The extension alone cannot access your vault.</p>
+          <div class="actions"><a class="button" href="./downloads/PasswordNote-Chrome-0.5.8.zip" download>Download Chrome extension 0.5.8</a><a href="./downloads/SHA256SUMS.txt">SHA-256 checksum</a></div>
+          <h3>Already have the matching Mac app?</h3>
+          <ol>
+            <li>Extract the ZIP and keep the folder. Open <code>chrome://extensions</code>, enable Developer mode, choose Load unpacked, and select the folder containing <code>manifest.json</code>.</li>
+            <li>Open PasswordNote on a regular HTTPS login page. Enable 登录框密码候选 and grant site access. Reload the page and click the username or password field.</li>
+            <li>Check the site and port in the Mac window before confirming. The page can read the filled credentials. You can revoke site access at any time and fill manually from the toolbar.</li>
+          </ol>
+          <p>Incognito windows and some embedded or multistep forms are unsupported. The extension can check for a passkey on your Mac. It cannot register or sign in with passkeys in Chrome.</p>
+        </section>
+        <section class="contact" id="en-contact">
+          <h2>Still need help?</h2>
+          <p>Describe your device model, OS and app versions, and steps to reproduce the problem. Never post personal information, accounts, passwords, verification codes, QR codes, screenshots, or vault files publicly.</p>
+          <a href="https://github.com/spragu33">Visit the developer’s GitHub profile ↗</a>
+        </section>
+      </div>
+      <footer><a href="./privacy.html#en">Privacy policy</a> · <a href="#en">Back to top ↑</a></footer>
+    </section>
+  </main>
+</body>
+</html>
