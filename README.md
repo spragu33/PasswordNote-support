@@ -8,9 +8,9 @@ PassNido keeps logins, passkeys and one-time codes in an encrypted local vault w
 
 ## Mac 与 Chrome · Mac and Chrome
 
-iPhone、iPad 和 Mac 正在准备通用购买。在付费地区，同一 Apple 账户计划只需购买一次。中国大陆计划免费。正式下载及价格以 App Store 为准。
+PassNido 计划支持通用购买。同一 Apple 账户只需购买一次，即可在兼容的 iPhone、iPad 和 Mac 上下载。美国计划售价为 1.99 美元。中国大陆将在满足当地合规要求后上架，计划售价为人民币 6 元。其他可售地区将按美区基准价换算为当地价格。实际价格和供应范围以 App Store 为准。
 
-Universal purchase is planned for iPhone, iPad and Mac. One purchase will cover supported devices on the same Apple Account in paid regions. We plan to offer the app for free in mainland China. Check the App Store for final availability and prices.
+We plan to offer PassNido as a universal purchase. Buy once and download it on compatible iPhone, iPad and Mac devices using the same Apple Account. The planned one-time price is US$1.99 in the United States and CNY 6 in mainland China. We plan to launch in mainland China once local compliance requirements are met. Prices in other eligible regions will be based on the U.S. price. Check the App Store for final pricing and availability.
 
 [PassNido for Chrome 1.0.0 ZIP](https://spragu33.github.io/PasswordNote-support/downloads/PasswordNote-Chrome-1.0.0.zip) · [桥接配置文件 · Bridge configuration](https://spragu33.github.io/PasswordNote-support/downloads/com.neo.passwordnote.bridge.json) · [连接说明](https://spragu33.github.io/PasswordNote-support/#downloads) · [Connection guide](https://spragu33.github.io/PasswordNote-support/#en-downloads) · [SHA-256](https://spragu33.github.io/PasswordNote-support/downloads/SHA256SUMS.txt)
 
