@@ -73,15 +73,19 @@
         </section>
         <section id="downloads" class="download">
           <h2>Mac 与 Chrome 扩展</h2>
-          <p><strong>Mac 版暂未提供公共安装包。</strong>Chrome 扩展 0.5.8 需要配套的 PasswordNote Mac 开发版及本机连接组件。仅安装扩展无法使用保险库。</p>
-          <div class="actions"><a class="button" href="./downloads/PasswordNote-Chrome-0.5.8.zip" download>下载 Chrome 扩展 0.5.8</a><a href="./downloads/SHA256SUMS.txt">SHA-256 校验值</a></div>
-          <h3>已安装配套 Mac 版？</h3>
+          <p><strong>Mac 版正在准备上架。</strong>计划支持通用购买。在付费地区，用同一 Apple 账户在 iPhone、iPad 或 Mac 上购买一次，即可在其他支持的设备上下载。中国大陆计划免费。实际价格与供应范围以 App Store 为准。</p>
+          <p>Mac 版包含 Chrome 连接功能，配套扩展无需另付费。购买记录由 App Store 管理。同步保险库还需在各设备登录同一 iCloud 账户，首次恢复时输入备份时的主密码。</p>
+          <div class="actions"><a class="button" href="./downloads/PasswordNote-Chrome-0.5.8.zip" download>下载 Chrome 扩展 0.5.8</a><a href="./downloads/com.neo.passwordnote.bridge.json" download>下载连接文件</a><a href="./downloads/SHA256SUMS.txt">SHA-256 校验值</a></div>
+          <h3>连接已安装的 Mac 版</h3>
+          <p>预览版适用于 macOS 15 及以上、Google Chrome 116 及以上。需要兼容的 PasswordNote Mac 版。只有扩展无法访问密码。正式商店版本的互通仍待验证，测试请用虚构资料。已配置开发版的用户请保留原有连接文件。</p>
           <ol>
+            <li>确认 Mac 版安装在 <code>/Applications/PasswordNote.app</code>，先打开一次。在访达按 ⇧⌘G 前往 <code>~/Library/Application Support/Google/Chrome/</code>。打开 <code>NativeMessagingHosts</code> 文件夹，没有就新建。</li>
+            <li>将上方连接文件 <code>com.neo.passwordnote.bridge.json</code> 放入该文件夹，保留文件名。若已有同名文件，请先核对配置，不要覆盖。文件只授权上方扩展连接这台 Mac 上的 PasswordNote。</li>
             <li>下载并解压 ZIP，保留扩展文件夹。打开 <code>chrome://extensions</code>，开启「开发者模式」，点「加载已解压的扩展程序」，选择包含 <code>manifest.json</code> 的目录。</li>
             <li>在普通 HTTPS 登录页打开 PasswordNote，启用「登录框密码候选」并授予网站权限。刷新页面，点用户名或密码框。</li>
             <li>在 Mac 窗口核对网站和端口后确认填充。网页可以读取已填入的内容。你可以随时撤销网站权限，改用工具栏手动填充。</li>
           </ol>
-          <p>扩展不支持无痕窗口和部分嵌入式或分步表单。扩展只能在 Mac 上检查通行密钥，不能在 Chrome 内用它注册或登录。</p>
+          <p>如需断开连接，在 Chrome 移除扩展，只移除刚才添加的连接文件即可。扩展不支持无痕窗口和部分嵌入式或分步表单。扩展只能在 Mac 上检查通行密钥，不能在 Chrome 内用它注册或登录。</p>
         </section>
         <section class="contact" id="contact">
           <h2>仍然需要帮助？</h2>
@@ -153,15 +157,19 @@
         </section>
         <section id="en-downloads" class="download">
           <h2>Mac and Chrome</h2>
-          <p><strong>A public Mac installer is not yet available.</strong> Chrome extension 0.5.8 requires the matching PasswordNote Mac development build and its local bridge. The extension alone cannot access your vault.</p>
-          <div class="actions"><a class="button" href="./downloads/PasswordNote-Chrome-0.5.8.zip" download>Download Chrome extension 0.5.8</a><a href="./downloads/SHA256SUMS.txt">SHA-256 checksum</a></div>
-          <h3>Already have the matching Mac app?</h3>
+          <p><strong>The Mac app is being prepared for the Mac App Store.</strong> We plan to offer universal purchase. In paid regions, buy once on iPhone, iPad or Mac and download on your other supported devices with the same Apple Account. We plan to offer the app for free in mainland China. Check the App Store for final availability and pricing.</p>
+          <p>Chrome support is included with the Mac app. The companion extension has no separate charge. The App Store handles purchases. To sync vault data, use the same iCloud account on each device and enter the original master password when restoring.</p>
+          <div class="actions"><a class="button" href="./downloads/PasswordNote-Chrome-0.5.8.zip" download>Download Chrome extension 0.5.8</a><a href="./downloads/com.neo.passwordnote.bridge.json" download>Connection file</a><a href="./downloads/SHA256SUMS.txt">SHA-256 checksums</a></div>
+          <h3>Connect an installed Mac app</h3>
+          <p>This preview requires macOS 15 or later, Google Chrome 116 or later and a compatible PasswordNote Mac app. The extension alone cannot access a vault. Compatibility with the final store build is pending verification. Use fictional data for tests. Keep existing development configurations intact.</p>
           <ol>
+            <li>Open <code>/Applications/PasswordNote.app</code> once. In Finder, press ⇧⌘G and go to <code>~/Library/Application Support/Google/Chrome/</code>. Open the <code>NativeMessagingHosts</code> folder or create it if missing.</li>
+            <li>Put the downloaded <code>com.neo.passwordnote.bridge.json</code> in that folder. Keep the filename. If the file exists, check the current configuration before proceeding. Do not overwrite it. Only the companion extension can use this connection.</li>
             <li>Extract the ZIP and keep the folder. Open <code>chrome://extensions</code>, enable Developer mode, choose Load unpacked, and select the folder containing <code>manifest.json</code>.</li>
             <li>Open PasswordNote on a regular HTTPS login page. Enable 登录框密码候选 and grant site access. Reload the page and click the username or password field.</li>
             <li>Check the site and port in the Mac window before confirming. The page can read the filled credentials. You can revoke site access at any time and fill manually from the toolbar.</li>
           </ol>
-          <p>Incognito windows and some embedded or multistep forms are unsupported. The extension can check for a passkey on your Mac. It cannot register or sign in with passkeys in Chrome.</p>
+          <p>To disconnect, remove the extension in Chrome and only the connection file you added above. Incognito windows and some embedded or multistep forms are unsupported. The extension can check for a passkey on your Mac. It cannot register or sign in with passkeys in Chrome.</p>
         </section>
         <section class="contact" id="en-contact">
           <h2>Still need help?</h2>

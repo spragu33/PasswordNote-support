@@ -1,18 +1,22 @@
-# PasswordNote 支持中心 · Support
+# PasswordNote
 
-[简体中文](./index.html) · [English](./index.html#en) · [隐私政策 / Privacy policy](./privacy.html)
+[支持中心](https://spragu33.github.io/PasswordNote-support/) · [Support](https://spragu33.github.io/PasswordNote-support/#en) · [隐私政策](https://spragu33.github.io/PasswordNote-support/privacy.html) · [Privacy policy](https://spragu33.github.io/PasswordNote-support/privacy.html#en)
 
-PasswordNote 将个人登录信息加密保存在设备上。你可以使用系统自动填充、生成一次性验证码，或选择通过 iCloud 同步和恢复保险库。当前应用界面为简体中文。
+用本机加密保险库整理密码、通行密钥和一次性验证码。可选 iCloud 同步与恢复。应用界面使用简体中文。
 
-PasswordNote encrypts logins on your device. Use AutoFill, generate one-time codes, or choose iCloud to sync and restore your vault. The app interface is currently in Simplified Chinese.
+PasswordNote keeps logins, passkeys and one-time codes in an encrypted local vault with optional iCloud sync and restore. The app interface is in Simplified Chinese.
 
 ## Mac 与 Chrome · Mac and Chrome
 
-Mac 版暂未提供公共安装包。Chrome 扩展 0.5.8 需配套 Mac 开发版及本机连接组件。下载后解压，在 Chrome 的扩展程序页面开启开发者模式，加载包含 manifest.json 的文件夹。
+iPhone、iPad 和 Mac 正在准备通用购买。在付费地区，同一 Apple 账户计划只需购买一次。中国大陆计划免费。正式下载及价格以 App Store 为准。
 
-The Mac installer is not yet publicly available. Chrome extension 0.5.8 requires the matching Mac development build and local bridge. Unzip the download, enable Developer mode on the Chrome extensions page, and load the folder containing manifest.json.
+Universal purchase is planned for iPhone, iPad and Mac. One purchase will cover supported devices on the same Apple Account in paid regions. We plan to offer the app for free in mainland China. Check the App Store for final availability and prices.
 
-[Chrome 0.5.8 ZIP](./downloads/PasswordNote-Chrome-0.5.8.zip) · [SHA-256](./downloads/SHA256SUMS.txt) · [安装说明](./index.html#downloads) · [Installation guide](./index.html#en-downloads)
+[Chrome 0.5.8 ZIP](https://spragu33.github.io/PasswordNote-support/downloads/PasswordNote-Chrome-0.5.8.zip) · [连接说明](https://spragu33.github.io/PasswordNote-support/#downloads) · [Connection guide](https://spragu33.github.io/PasswordNote-support/#en-downloads) · [SHA-256](https://spragu33.github.io/PasswordNote-support/downloads/SHA256SUMS.txt)
+
+Mac 版包含 Chrome 连接功能。扩展无需另付费，须搭配兼容的 Mac 版。当前提供预览版扩展，请使用虚构资料测试。
+
+The Chrome companion is included at no extra cost and requires a compatible Mac app. Use fictional data with the preview extension.
 
 ## 联系 · Contact
 
