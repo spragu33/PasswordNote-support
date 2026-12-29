@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <title>PasswordNote 支持中心 · Support</title>
-  <meta name="description" content="创建和恢复 PasswordNote 保险库，设置自动填充、身份验证器和 Apple Watch，了解 Mac 与 Chrome 扩展。">
+  <title>PassNido 支持中心 · Support</title>
+  <meta name="description" content="创建和恢复 PassNido 保险库，设置自动填充、身份验证器和 Apple Watch，了解 Mac 与 Chrome 扩展。">
   <link rel="icon" href="./icon.png">
   <link rel="stylesheet" href="./style.css">
 </head>
@@ -14,13 +14,13 @@
     <section id="zh" aria-labelledby="zh-title">
       <header>
         <nav aria-label="支持中心导航">
-          <a class="brand" href="./">PasswordNote</a>
+          <a class="brand" href="./">PassNido</a>
           <a href="#guide">使用指南</a><a href="./privacy.html">隐私政策</a><a href="#en" lang="en">English</a>
         </nav>
       </header>
       <div class="hero">
         <img src="./icon.png" width="104" height="104" alt="">
-        <h1 id="zh-title">PasswordNote 支持中心</h1>
+        <h1 id="zh-title">PassNido 支持中心</h1>
         <p>从第一次保存密码，到换机找回保险库。</p>
         <div class="actions"><a class="button" href="#guide">开始使用</a><a href="#downloads">Mac 与 Chrome 扩展 ↘</a></div>
       </div>
@@ -36,7 +36,7 @@
             </article>
             <article>
               <h3>在登录框中填入密码</h3>
-              <p>在「设置 → 密码自动填充」打开系统设置并启用 PasswordNote。在支持的登录框中选取账号，验证身份后填入。</p>
+              <p>在「设置 → 密码自动填充」打开系统设置并启用 PassNido。在支持的登录框中选取账号，验证身份后填入。</p>
               <p>没有匹配项时，点「新建密码」。核对网站后选「保存并填入」，再自行提交。此操作不会修改网站密码。</p>
             </article>
             <article>
@@ -68,21 +68,22 @@
           </details>
           <details>
             <summary>为什么网页没有密码候选？</summary>
-            <p>检查系统自动填充设置和 App 的「显示匹配账号建议」，再解锁一次。核对完整主机名和端口。部分自定义输入框不支持系统自动填充。在 Chrome 中还需单独安装并授权扩展。</p>
+            <p>检查系统自动填充设置和 App 的「显示匹配账号建议」，再解锁一次。核对完整主机名和端口。部分自定义输入框不支持系统自动填充。在 Mac 上使用 Chrome 时，还需<a href="#downloads">配置本机桥接、加载扩展并授权网站</a>。</p>
           </details>
         </section>
         <section id="downloads" class="download">
           <h2>Mac 与 Chrome 扩展</h2>
           <p><strong>Mac 版正在准备上架。</strong>计划支持通用购买。在付费地区，用同一 Apple 账户在 iPhone、iPad 或 Mac 上购买一次，即可在其他支持的设备上下载。中国大陆计划免费。实际价格与供应范围以 App Store 为准。</p>
-          <p>Mac 版包含 Chrome 连接功能，配套扩展无需另付费。购买记录由 App Store 管理。同步保险库还需在各设备登录同一 iCloud 账户，首次恢复时输入备份时的主密码。</p>
-          <div class="actions"><a class="button" href="./downloads/PasswordNote-Chrome-1.0.0.zip" download>下载 Chrome 扩展 1.0.0</a><a href="./downloads/com.neo.passwordnote.bridge.json" download>下载连接文件</a><a href="./downloads/SHA256SUMS.txt">SHA-256 校验值</a></div>
-          <h3>连接已安装的 Mac 版</h3>
-          <p>预览版适用于 macOS 15 及以上、Google Chrome 116 及以上。需要兼容的 PasswordNote Mac 版。只有扩展无法访问密码。正式商店版本的互通仍待验证，测试请用虚构资料。已配置开发版的用户请保留原有连接文件。</p>
+          <p>配套扩展无需另付费。<strong>安装 Mac 版后，仍需手动配置 Chrome 原生消息桥接并加载扩展。</strong>扩展通过这台 Mac 上的 PassNido 访问保险库，无法单独使用。跨设备同步需要同一 iCloud 账户，首次恢复时要输入备份时的主密码。</p>
+          <p>预览版需要 macOS 15 或更高版本、Google Chrome 116 或更高版本和兼容的 PassNido Mac 版。正式商店版本的互通仍待验证，测试请用虚构资料。</p>
+          <div class="actions"><a class="button" href="./downloads/PasswordNote-Chrome-1.0.0.zip" download>下载 PassNido 扩展 1.0.0</a><a href="./downloads/com.neo.passwordnote.bridge.json" download>下载桥接配置文件</a><a href="./downloads/SHA256SUMS.txt">SHA-256 校验值</a></div>
+          <h3>连接这台 Mac 上的 PassNido</h3>
+          <p>插件下载文件沿用旧名称，请保留原文件名。已配置开发版的用户请保留原有连接文件，直接从加载扩展开始。</p>
           <ol>
-            <li>确认 Mac 版安装在 <code>/Applications/PasswordNote.app</code>，先打开一次。在访达按 ⇧⌘G 前往 <code>~/Library/Application Support/Google/Chrome/</code>。打开 <code>NativeMessagingHosts</code> 文件夹，没有就新建。</li>
-            <li>将上方连接文件 <code>com.neo.passwordnote.bridge.json</code> 放入该文件夹，保留文件名。若已有同名文件，请先核对配置，不要覆盖。文件只授权上方扩展连接这台 Mac 上的 PasswordNote。</li>
+            <li>确认 Mac 版安装在 <code>/Applications/PassNido.app</code>，先打开一次。在访达按 ⇧⌘G 前往 <code>~/Library/Application Support/Google/Chrome/</code>。打开 <code>NativeMessagingHosts</code> 文件夹，没有就新建。</li>
+            <li>将上方连接文件 <code>com.neo.passwordnote.bridge.json</code> 放入该文件夹，保留文件名。若已有同名文件，请先核对配置，不要覆盖。文件只授权上方扩展连接这台 Mac 上的 PassNido。</li>
             <li>下载并解压 ZIP，保留扩展文件夹。打开 <code>chrome://extensions</code>，开启「开发者模式」，点「加载已解压的扩展程序」，选择包含 <code>manifest.json</code> 的目录。</li>
-            <li>在普通 HTTPS 登录页打开 PasswordNote，启用「登录框密码候选」并授予网站权限。刷新页面，点用户名或密码框。</li>
+            <li>在普通 HTTPS 登录页点击 Chrome 工具栏中的 PassNido，启用「登录框密码候选」并授予网站权限。刷新页面，点用户名或密码框。</li>
             <li>在 Mac 窗口核对网站和端口后确认填充。网页可以读取已填入的内容。你可以随时撤销网站权限，改用工具栏手动填充。</li>
           </ol>
           <p>如需断开连接，在 Chrome 移除扩展，只移除刚才添加的连接文件即可。扩展不支持无痕窗口和部分嵌入式或分步表单。扩展只能在 Mac 上检查通行密钥，不能在 Chrome 内用它注册或登录。</p>
@@ -98,13 +99,13 @@
     <section id="en" lang="en" aria-labelledby="en-title">
       <header>
         <nav aria-label="Support navigation">
-          <a class="brand" href="#en">PasswordNote</a>
+          <a class="brand" href="#en">PassNido</a>
           <a href="#en-guide">Guide</a><a href="./privacy.html#en">Privacy</a><a href="#zh" lang="zh-Hans">简体中文</a>
         </nav>
       </header>
       <div class="hero">
         <img src="./icon.png" width="104" height="104" alt="">
-        <h1 id="en-title">PasswordNote Support</h1>
+        <h1 id="en-title">PassNido Support</h1>
         <p>Save your first login, set up AutoFill, or restore your vault on a new device.</p>
         <div class="actions"><a class="button" href="#en-guide">Get started</a><a href="#en-downloads">Mac and Chrome ↘</a></div>
       </div>
@@ -120,13 +121,13 @@
             </article>
             <article>
               <h3>Fill a login</h3>
-              <p>Open 设置 → 密码自动填充 and follow the link to system settings. Enable PasswordNote. Select an account in a supported login field and verify your identity.</p>
+              <p>Open 设置 → 密码自动填充 and follow the link to system settings. Enable PassNido. Select an account in a supported login field and verify your identity.</p>
               <p>If there’s no match, tap 新建密码. Check the address, then tap 保存并填入 to save and fill. Submit the form yourself. This does not change your password on the website.</p>
             </article>
             <article>
               <h3>Add an authenticator</h3>
               <p>Open 类别 → 身份验证器 → ＋. Scan a single setup QR code or enter its secret manually. You can link the generator to an existing login.</p>
-              <p>Enter the generated code on the website, confirm setup, and keep your recovery codes separately. PasswordNote supports TOTP codes. Push approvals are unavailable.</p>
+              <p>Enter the generated code on the website, confirm setup, and keep your recovery codes separately. PassNido supports TOTP codes. Push approvals are unavailable.</p>
             </article>
             <article>
               <h3>View passwords on your watch</h3>
@@ -152,21 +153,22 @@
           </details>
           <details>
             <summary>Why are login suggestions missing?</summary>
-            <p>Check system AutoFill and 显示匹配账号建议, then unlock PasswordNote once. Check the exact hostname and port. Some custom fields do not support AutoFill. Chrome also requires a separate extension and site permission.</p>
+            <p>Check system AutoFill and 显示匹配账号建议, then unlock PassNido once. Check the exact hostname and port. Some custom fields do not support AutoFill. For Chrome on Mac, <a href="#en-downloads">set up the local bridge, load the extension and grant site access</a>.</p>
           </details>
         </section>
         <section id="en-downloads" class="download">
           <h2>Mac and Chrome</h2>
           <p><strong>The Mac app is being prepared for the Mac App Store.</strong> We plan to offer universal purchase. In paid regions, buy once on iPhone, iPad or Mac and download on your other supported devices with the same Apple Account. We plan to offer the app for free in mainland China. Check the App Store for final availability and pricing.</p>
-          <p>Chrome support is included with the Mac app. The companion extension has no separate charge. The App Store handles purchases. To sync vault data, use the same iCloud account on each device and enter the original master password when restoring.</p>
-          <div class="actions"><a class="button" href="./downloads/PasswordNote-Chrome-1.0.0.zip" download>Download Chrome extension 1.0.0</a><a href="./downloads/com.neo.passwordnote.bridge.json" download>Connection file</a><a href="./downloads/SHA256SUMS.txt">SHA-256 checksums</a></div>
-          <h3>Connect an installed Mac app</h3>
-          <p>This preview requires macOS 15 or later, Google Chrome 116 or later and a compatible PasswordNote Mac app. The extension alone cannot access a vault. Compatibility with the final store build is pending verification. Use fictional data for tests. Keep existing development configurations intact.</p>
+          <p>The companion extension has no separate charge. <strong>After installing the Mac app, you still need to configure Chrome’s native messaging bridge and load the extension manually.</strong> The extension needs PassNido on this Mac to access your vault. To sync across devices, use the same iCloud account on each device and enter the original master password when restoring.</p>
+          <p>This preview requires macOS 15 or later, Google Chrome 116 or later and a compatible PassNido Mac app. Compatibility with the final store build is pending verification. Use fictional data for tests.</p>
+          <div class="actions"><a class="button" href="./downloads/PasswordNote-Chrome-1.0.0.zip" download>Download PassNido for Chrome 1.0.0</a><a href="./downloads/com.neo.passwordnote.bridge.json" download>Bridge configuration</a><a href="./downloads/SHA256SUMS.txt">SHA-256 checksums</a></div>
+          <h3>Connect Chrome to PassNido on this Mac</h3>
+          <p>The extension download keeps its original filename. Keep the filenames as supplied. If you already configured a development build, keep the existing bridge configuration and skip to loading the extension.</p>
           <ol>
-            <li>Open <code>/Applications/PasswordNote.app</code> once. In Finder, press ⇧⌘G and go to <code>~/Library/Application Support/Google/Chrome/</code>. Open the <code>NativeMessagingHosts</code> folder or create it if missing.</li>
+            <li>Open <code>/Applications/PassNido.app</code> once. In Finder, press ⇧⌘G and go to <code>~/Library/Application Support/Google/Chrome/</code>. Open the <code>NativeMessagingHosts</code> folder or create it if missing.</li>
             <li>Put the downloaded <code>com.neo.passwordnote.bridge.json</code> in that folder. Keep the filename. If the file exists, check the current configuration before proceeding. Do not overwrite it. Only the companion extension can use this connection.</li>
             <li>Extract the ZIP and keep the folder. Open <code>chrome://extensions</code>, enable Developer mode, choose Load unpacked, and select the folder containing <code>manifest.json</code>.</li>
-            <li>Open PasswordNote on a regular HTTPS login page. Enable 登录框密码候选 and grant site access. Reload the page and click the username or password field.</li>
+            <li>On a regular HTTPS login page, click PassNido in the Chrome toolbar. Enable 登录框密码候选 and grant site access. Reload the page and click the username or password field.</li>
             <li>Check the site and port in the Mac window before confirming. The page can read the filled credentials. You can revoke site access at any time and fill manually from the toolbar.</li>
           </ol>
           <p>To disconnect, remove the extension in Chrome and only the connection file you added above. Incognito windows and some embedded or multistep forms are unsupported. The extension can check for a passkey on your Mac. It cannot register or sign in with passkeys in Chrome.</p>
