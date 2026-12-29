@@ -1,2 +1,3 @@
 d68981a60bbc4ab523a5c3bd79c20a11d1354f514956934d97d280df88eee133  PasswordNote-Chrome-0.5.8.zip
+37bba791dbbbc1c5deead199448b4d6f5bdc5df85195c2f1149a23836739ac90  PasswordNote-Chrome-1.0.0.zip
 c500ac7eda9c2fb81f004a923e32696385943b2858394f48c53170fd06711b9d  com.neo.passwordnote.bridge.json

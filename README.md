@@ -12,7 +12,7 @@ iPhone、iPad 和 Mac 正在准备通用购买。在付费地区，同一 Apple 
 
 Universal purchase is planned for iPhone, iPad and Mac. One purchase will cover supported devices on the same Apple Account in paid regions. We plan to offer the app for free in mainland China. Check the App Store for final availability and prices.
 
-[Chrome 0.5.8 ZIP](https://spragu33.github.io/PasswordNote-support/downloads/PasswordNote-Chrome-0.5.8.zip) · [连接说明](https://spragu33.github.io/PasswordNote-support/#downloads) · [Connection guide](https://spragu33.github.io/PasswordNote-support/#en-downloads) · [SHA-256](https://spragu33.github.io/PasswordNote-support/downloads/SHA256SUMS.txt)
+[Chrome 1.0.0 ZIP](https://spragu33.github.io/PasswordNote-support/downloads/PasswordNote-Chrome-1.0.0.zip) · [连接说明](https://spragu33.github.io/PasswordNote-support/#downloads) · [Connection guide](https://spragu33.github.io/PasswordNote-support/#en-downloads) · [SHA-256](https://spragu33.github.io/PasswordNote-support/downloads/SHA256SUMS.txt)
 
 Mac 版包含 Chrome 连接功能。扩展无需另付费，须搭配兼容的 Mac 版。当前提供预览版扩展，请使用虚构资料测试。
 
